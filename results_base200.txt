@@ -1,0 +1,4 @@
+k=4 base=200 triples=1104834 admissible=1104834 distinct=1095286 maxmult=7 f=1095286 hist=1:1086258 2:8666 3:219 4:134 5:4 6:4 7:1 first_collision_sum=2673
+k=5 base=200 triples=1180254 admissible=1180254 distinct=1180233 maxmult=2 f=1180233 hist=1:1180212 2:21 first_collision_sum=1375298099
+k=6 base=200 triples=1226695 admissible=1226695 distinct=1226676 maxmult=2 f=1226676 hist=1:1226657 2:19 first_collision_sum=160426514
+k=7 base=200 triples=1373701 admissible=1256969 distinct=1373701 maxmult=1 residue_collisions=0 f_if_distinct=1256969

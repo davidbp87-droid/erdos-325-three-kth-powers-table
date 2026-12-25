@@ -1,0 +1,6 @@
+k=4 base=200 admissible=1104834 f=1095286 maxmult=7 hist={1: 1086258, 2: 8666, 3: 219, 4: 134, 5: 4, 6: 4, 7: 1}
+k=5 base=200 admissible=1180254 f=1180233 maxmult=2 hist={1: 1180212, 2: 21}
+k=6 base=200 admissible=1226695 f=1226676 maxmult=2 hist={1: 1226657, 2: 19}
+k=7 base=200 triples=1373701 distinct_exact=1373701
+collision controls passed
+PASS independent325

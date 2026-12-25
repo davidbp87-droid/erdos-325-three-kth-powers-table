@@ -1,0 +1,9 @@
+k=4 base=1000 stored=135657735 admissible=135657735 distinct=135272106 maxmult=12 f=135272106 hist=1:134912631 2:345208 3:5161 4:7926 5:146 6:764 7:11 8:237 9:14 10:4 12:4 first_collision_sum=2673
+k=5 base=1000 stored=145020270 admissible=145020270 distinct=145019874 maxmult=2 f=145019874 hist=1:145019478 2:396 first_collision_sum=1375298099
+k=6 base=1000 stored=150806770 admissible=150806770 distinct=150806577 maxmult=2 f=150806577 hist=1:150806384 2:193 first_collision_sum=160426514
+k=7 base=1000 stored=167668501 admissible=154614388 distinct=167668501 maxmult=1 residue_collisions=0 f_if_distinct=154614388
+k=8 base=1000 stored=167668501 admissible=157245086 distinct=167668501 maxmult=1 residue_collisions=0 f_if_distinct=157245086
+k=9 base=1000 stored=167668501 admissible=159135899 distinct=167668501 maxmult=1 residue_collisions=0 f_if_distinct=159135899
+k=10 base=1000 stored=167668501 admissible=160538494 distinct=167668501 maxmult=1 residue_collisions=0 f_if_distinct=160538494
+k=11 base=1000 stored=167668501 admissible=161608569 distinct=167668501 maxmult=1 residue_collisions=0 f_if_distinct=161608569
+k=12 base=1000 stored=167668501 admissible=162439470 distinct=167668501 maxmult=1 residue_collisions=0 f_if_distinct=162439470

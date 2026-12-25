@@ -1,0 +1,11 @@
+{
+  "problem": 325,
+  "outcome_class": "PARTIAL exact finite table; asymptotic open for 3<=k<=25; not prize-eligible",
+  "base": 1000,
+  "f_k3_1000_pow_k": {"4": 135272106, "5": 145019874, "6": 150806577,
+    "7": 154614388, "8": 157245086, "9": 159135899, "10": 160538494,
+    "11": 161608569, "12": 162439470},
+  "distinct_triple_sums_base_1000_k_7_to_12": true,
+  "triples_base_1000": 167668501,
+  "date": "2026-12-25"
+}
